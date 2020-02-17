@@ -1,9 +1,9 @@
 ### Projects using ttyd
 
-> Feel free to edit this page to add your own 😊
+> Feel free to edit this page to add your own projects 😊
 
 - [DomTerm](https://domterm.org): uses a fork of ttyd ([#35](https://github.com/tsl0922/ttyd/issues/35))
-- [Home Assistant Community Add-on: SSH & Web Terminal](https://github.com/hassio-addons/addon-terminal)
+- [Home Assistant Community Add-on: SSH & Web Terminal](https://github.com/hassio-addons/addon-ssh)
 - [httpsh](https://github.com/leshniak/httpsh) 🔒🐚 – secure shell in your browser
 - [instantbox](https://github.com/instantbox/instantbox): Get a clean, ready-to-go Linux box in seconds
 - [unRAID NAS Server](https://unraid.net): uses ttyd as it's web terminal
