@@ -1,4 +1,6 @@
 ttyd can be built with [MSYS2](https://www.msys2.org/) on windows. The build instructions is removed from the master branch, please refer to the old release: https://github.com/tsl0922/ttyd/tree/1.5.2/msys2.
 
+Eventually, ttyd will support the native [ConPTY](https://blogs.msdn.microsoft.com/commandline/2018/08/02/windows-command-line-introducing-the-windows-pseudo-console-conpty/) API on windows 10 ([#101](https://github.com/tsl0922/ttyd/issues/101#issuecomment-413773564)).
+
 > **NOTE:** Native windows console programs may not work correctly due to [pty incompatibility issues](https://github.com/mintty/mintty/blob/master/wiki/Tips.md#inputoutput-interaction-with-alien-programs).
  As a workaround, you can use [winpty](https://github.com/rprichard/winpty) as a wrapper to invoke the windows program, eg: `ttyd winpty cmd`.
