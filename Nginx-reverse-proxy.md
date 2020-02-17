@@ -1,3 +1,5 @@
+Example [nginx](https://nginx.org) conf for ttyd.
+
 ### Proxy under root
 
 ```nginx
@@ -14,7 +16,7 @@ location / {
 
 ### Proxy under a subpath
 
-Example [nginx](https://nginx.org) conf to proxy ttyd under the `/ttyd` path:
+proxy ttyd under the `/ttyd` path:
 
 ```nginx
 location ~ ^/ttyd(.*)$ {
