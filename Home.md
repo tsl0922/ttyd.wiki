@@ -6,4 +6,4 @@
 - [Home Assistant Community Add-on: SSH & Web Terminal](https://github.com/hassio-addons/addon-ssh)
 - [httpsh](https://github.com/leshniak/httpsh) 🔒🐚 – secure shell in your browser
 - [instantbox](https://github.com/instantbox/instantbox): Get a clean, ready-to-go Linux box in seconds
-- [unRAID NAS Server](https://unraid.net): uses ttyd as it's web terminal
+- [unRAID NAS Server](https://unraid.net): uses ttyd as its web terminal
