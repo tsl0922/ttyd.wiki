@@ -3,7 +3,7 @@
 ttyd starts web server at port `7681` by default, you can use the `-p` option to change it, the `command` will be started with `arguments` as options. For example, run:
 
 ```bash
-ttyd -p 8080 bash -x
+ttyd -p 8080 bash
 ```
 Then open <http://localhost:8080> with a browser, you will get a bash shell with debug mode enabled.
 
