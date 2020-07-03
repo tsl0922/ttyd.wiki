@@ -1,4 +1,14 @@
-## Example Usage
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Basic Usage](#basic-usage)
+- [Docker image](#docker-image)
+- [Systemd service (on linux)](#systemd-service-on-linux)
+- [Let's Encrypt certificates](#lets-encrypt-certificates)
+- [Nginx reverse proxy](#nginx-reverse-proxy)
+
+<!-- markdown-toc end -->
+# Basic Usage
 
 ttyd starts web server at port `7681` by default, you can use the `-p` option to change it, the `command` will be started with `arguments` as options. For example, run:
 
@@ -13,12 +23,12 @@ Then open <http://localhost:8080> with a browser, you will get a bash shell with
 - You can even run a none shell command like vim, try: `ttyd vim`, the web browser will show you a vim editor.
 - Sharing single process with multiple clients: `ttyd tmux new -A -s ttyd vim`, run `tmux new -A -s ttyd` to connect to the tmux session from terminal.
 
-## Docker image
+# Docker image
 
 - Sharing single docker container with multiple clients: `docker run -it --rm -p 7681:7681 tsl0922/ttyd`.
 - Creating new docker container for each client: `ttyd docker run -it --rm ubuntu`.
 
-## Systemd service (on linux)
+# Systemd service (on linux)
 
 In order to have ttyd launch on startup and restart automatically on error, you can create and enable a service file running its binary. Say we've downloaded a binary from the [releases page](https://github.com/tsl0922/ttyd/releases) and moved it to `/opt` (so its full path is now `/opt/ttyd`). paste the following content into `/etc/systemd/system/ttyd.service`:
 ```
@@ -45,9 +55,9 @@ sudo systemctl start ttyd && sudo systemctl enable ttyd
 
 **MAKE SURE YOU DON'T RUN ANY COMMAND OTHER THAN `login` AS ROOT, AND THAT YOUR ROOT ACCOUNT HAS NO PASSWORD. IF YOU CHOOSE TO RUN A DIFFERENT COMMAND, USE ANY NON-ROOT USER.**
 
-## [Let's Encrypt](https://letsencrypt.org/) certificates
+# Let's Encrypt certificates
 
-Let's Encrypt is a Certificate Authority that grants SSL certificates for free, and automatically (via a CLI). First, install their CLI - [certbot](https://certbot.eff.org/), then you can request a certificate for your domain:
+[Let's Encrypt](https://letsencrypt.org/) is a Certificate Authority that grants SSL certificates for free, and automatically (via a CLI). First, install their CLI - [certbot](https://certbot.eff.org/), then you can request a certificate for your domain:
 ```
 certbot certonly -d <your domain>
 ```
@@ -57,7 +67,7 @@ You'll now be able to run ttyd on HTTPS:
 ttyd --ssl --ssl-cert /etc/letsencrypt/live/<your domain>/fullchain.pem --ssl-key /etc/letsencrypt/live/<your domain>/privkey.pem <command>
 ```
 
-## Nginx reverse proxy
+# Nginx reverse proxy
 If you're interested in running multiple web services on the same machine, a reverse proxy server such as Nginx might be useful!
 After installing and activating the nginx service, paste the following into `/etc/nginx/sites-available/ttyd`:
 
@@ -96,3 +106,4 @@ server {
     return 404;
 }
 ```
+
