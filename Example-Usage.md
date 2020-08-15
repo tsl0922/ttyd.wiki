@@ -22,6 +22,18 @@ Then open <http://localhost:8080> with a browser, you will get a bash shell with
 - If you want to login with your system accounts on the web browser, run `ttyd login`.
 - You can even run a none shell command like vim, try: `ttyd vim`, the web browser will show you a vim editor.
 - Sharing single process with multiple clients: `ttyd tmux new -A -s ttyd vim`, run `tmux new -A -s ttyd` to connect to the tmux session from terminal.
+- Turn off leave alert message
+```
+ttyd -p 8080 -t disableLeaveAlert=true bash
+```
+- Change font size 
+```
+ttyd -p 8080 -t fontSize=16 bash
+```
+- Access it only on localhost
+```
+ttyd -p 8080 -i 127.0.0.1 bash
+```
 
 # Docker image
 
