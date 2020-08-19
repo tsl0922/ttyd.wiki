@@ -1,6 +1,6 @@
 # Introduction
 
-ttyd has a mechanism to pass server side command-line arguments to the browser page which is called "client options"
+ttyd has a mechanism to pass server side command-line arguments to the browser page which is called **client options**.
 
 # Usage
 
@@ -22,6 +22,12 @@ ttyd has a mechanism to pass server side command-line arguments to the browser p
 
 You can use the client option to change all the settings of xterm defined in [ITerminalOptions](https://xtermjs.org/docs/api/terminal/interfaces/iterminaloptions/), examples:
 
-- `-t cursorStyle=bar`
-- `-t lineHeight=1.5`
-- `-t 'theme={"background": "green"}'`
+- `-t cursorStyle=bar`: set cursor style to `bar`
+- `-t lineHeight=1.5`: set line-height to `1.5`
+- `-t 'theme={"background": "green"}'`: set background color to `green`
+
+to try the example options above, run:
+
+```bash
+ttyd -t cursorStyle=bar -t lineHeight=1.5 -t 'theme={"background": "green"}' bash
+```
