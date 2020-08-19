@@ -1,5 +1,3 @@
-# Introduction
-
 ttyd has a mechanism to pass server side command-line arguments to the browser page which is called **client options**.
 
 # Usage
