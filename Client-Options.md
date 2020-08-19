@@ -1,12 +1,8 @@
-ttyd has a mechanism to pass server side command-line arguments to the browser page which is called **client options**.
-
-# Usage
+ttyd has a mechanism to pass server side command-line arguments to the browser page which is called **client options**:
 
 ```bash
 -t, --client-option     Send option to client (format: key=value), repeat to add more options
 ```
-
-# Options
 
 ## Basic usage
 
