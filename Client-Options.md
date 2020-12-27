@@ -9,6 +9,7 @@ ttyd has a mechanism to pass server side command-line arguments to the browser p
 - `-t rendererType=webgl`: use the experimental [webgl](https://www.npmjs.com/package/xterm-addon-webgl) renderer for xterm.js
 - `-t disableLeaveAlert=true`: disable the leave page alert ([#294](https://github.com/tsl0922/ttyd/issues/294))
 - `-t disableResizeOverlay=true`: disable the terminal resize overlay ([#446](https://github.com/tsl0922/ttyd/issues/446))
+- `-t disableReconnect=true`: prevent the terminal from reconnecting on connection error/close ([#478](https://github.com/tsl0922/ttyd/issues/478))
 - `-t titleFixed=hello`: set a fixed title for the browser window ([#133](https://github.com/tsl0922/ttyd/issues/133))
 - `-t fontSize=20`: change the font size of the terminal
 
