@@ -7,3 +7,5 @@
 - [httpsh](https://github.com/leshniak/httpsh) 🔒🐚 – secure shell in your browser
 - [instantbox](https://github.com/instantbox/instantbox): Get a clean, ready-to-go Linux box in seconds
 - [unRAID NAS Server](https://unraid.net): uses ttyd as its web terminal
+- [ttyc](https://github.com/Depau/ttyc): ttyd command line client
+- [Wi-Se](https://github.com/Depau/wi-se-sw/): ESP8266 Remote UART/Serial Terminal - Uses ttyd's web terminal and a compatible protocol
