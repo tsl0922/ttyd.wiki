@@ -1,3 +1,7 @@
+**UPDATE:** The ConPTY support was added on master now, you can download a precompiled binary for win10 (1809 or later) from the recent actions build. For windows version under win10 1809, you can still use the instructions bellow to build ttyd with MSYS2.
+
+--------------------
+
 ttyd can be built with [MSYS2](https://www.msys2.org/) on windows. The build instructions is removed from the master branch, please refer to the old release: https://github.com/tsl0922/ttyd/tree/1.5.2/msys2.
 
 > **NOTE:** Native windows console programs may not work correctly due to [pty incompatibility issues](https://github.com/mintty/mintty/blob/master/wiki/Tips.md#inputoutput-interaction-with-alien-programs).
