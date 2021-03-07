@@ -1,4 +1,4 @@
-**UPDATE:** The ConPTY support was added on master now, you can download a precompiled binary for win10 (1809 or later) from the recent actions build. For windows version under win10 1809, you can still use the instructions bellow to build ttyd with MSYS2.
+**UPDATE:** The [ConPTY][conpty] support was added on master now, you can download a precompiled binary for win10 (1809 or later) from the recent actions build. For windows version under win10 1809, you can still use the instructions bellow to build ttyd with MSYS2.
 
 --------------------
 
@@ -9,4 +9,6 @@ ttyd can be built with [MSYS2](https://www.msys2.org/) on windows. The build ins
 
 --------------------
 
-Eventually, ttyd will support the native [ConPTY](https://blogs.msdn.microsoft.com/commandline/2018/08/02/windows-command-line-introducing-the-windows-pseudo-console-conpty/) API on windows 10 ([#101](https://github.com/tsl0922/ttyd/issues/101#issuecomment-413773564)).
+~~Eventually, ttyd will support the native [ConPTY][conpty] API on windows 10 ([#101](https://github.com/tsl0922/ttyd/issues/101#issuecomment-413773564)).~~
+
+[conpty]: https://blogs.msdn.microsoft.com/commandline/2018/08/02/windows-command-line-introducing-the-windows-pseudo-console-conpty/
