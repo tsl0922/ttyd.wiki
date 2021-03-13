@@ -9,3 +9,7 @@
 - [unRAID NAS Server](https://unraid.net): uses ttyd as its web terminal
 - [ttyc](https://github.com/Depau/ttyc): ttyd command line client
 - [Wi-Se](https://github.com/Depau/wi-se-sw/): ESP8266 Remote UART/Serial Terminal - Uses ttyd's web terminal and a compatible protocol
+
+ttyd is also packaged in various repositories:
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/ttyd.svg)](https://repology.org/project/ttyd/versions)
