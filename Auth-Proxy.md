@@ -1,4 +1,4 @@
-The `--auth-header` command-line flag will configure ttyd to let a HTTP reverse proxy handle authentication.
+The `-H, --auth-header` command-line flag will configure ttyd to let a HTTP reverse proxy handle authentication.
 
 **Running ttyd**
 
