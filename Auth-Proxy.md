@@ -4,7 +4,7 @@ Here is an example to make Apache's basic auth work with ttyd's auth proxy:
 
 **Running ttyd**
 
-> **Security NOTICE**: Since the auth proxy feature will make ttyd trust any request with none empty `X-WEBAUTH-USER` header value, you should always start ttyd on a unix domain socket. If you really want ttyd to listen on an IP address or interface, do not forget to block direct requests to ttyd that you do not trust with your firewall (for example: iptables on linux).
+> **Security NOTICE**: Since the auth proxy feature will make ttyd trust any request with none empty `X-WEBAUTH-USER` header value, you should always start ttyd on a unix domain socket. If you really want ttyd to listen on an IP or interface, do not forget to block direct requests to ttyd that you do not trust with your firewall (for example: iptables on linux).
  
 ```bash
 ttyd -i /tmp/ttyd.sock -H X-WEBAUTH-USER bash
