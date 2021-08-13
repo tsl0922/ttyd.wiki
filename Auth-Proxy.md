@@ -10,7 +10,7 @@ Here is an example to make Apache's basic auth work with ttyd's auth proxy:
 ttyd -i /tmp/ttyd.sock -H X-WEBAUTH-USER bash
 ```
 
-To make Apache work, the socket file also needs to allow `www-user` to access:
+To make Apache work, we also need to allow `www-user` to access the unix domain socket file:
 
 ```
 sudo chown www-data:www-data /tmp/ttyd.sock
