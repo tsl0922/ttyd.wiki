@@ -1,4 +1,4 @@
-**UPDATE:** The [ConPTY][conpty] support was added on master now, you can download a precompiled binary for win10 (1809 or later) from the recent actions build. For windows version under win10 1809, you can still use the instructions bellow to build ttyd with MSYS2.
+**UPDATE:** The [ConPTY][conpty] support was added on master now, you can download a precompiled binary for win10 (1809 or later) from the recent release page. For windows version under win10 1809, you can still use the instructions bellow to build ttyd with MSYS2.
 
 --------------------
 
