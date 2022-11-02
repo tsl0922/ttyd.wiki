@@ -12,7 +12,7 @@ ttyd has a mechanism to pass server side command-line arguments to the browser p
 - `-t disableReconnect=true`: prevent the terminal from reconnecting on connection error/close ([#478](https://github.com/tsl0922/ttyd/issues/478))
 - `-t enableZmodem=true`: enable [ZMODEM](https://en.wikipedia.org/wiki/ZMODEM) / [lrzsz](https://ohse.de/uwe/software/lrzsz.html) file transfer support
 - `-t enableTrzsz=true`: enable [trzsz](https://trzsz.github.io) file transfer support ([#905](https://github.com/tsl0922/ttyd/issues/905))
-- `-t enableSixel=true`: enable [Sixel](https://en.wikipedia.org/wiki/Sixel) image output support ([Usage](https://saitoha.github.io/libsixel/))
+- `-t enableSixel=true`: enable [Sixel](https://en.wikipedia.org/wiki/Sixel) image output support ([img2sixel](https://saitoha.github.io/libsixel) / [lsix](https://github.com/hackerb9/lsix))
 - `-t titleFixed=hello`: set a fixed title for the browser window ([#133](https://github.com/tsl0922/ttyd/issues/133))
 - `-t fontSize=20`: change the font size of the terminal
 
