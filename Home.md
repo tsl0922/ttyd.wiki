@@ -9,7 +9,8 @@
 - [unRAID NAS Server](https://unraid.net): uses ttyd as its web terminal
 - [ttyc](https://github.com/Depau/ttyc): ttyd command line client
 - [Wi-Se](https://github.com/Depau/wi-se-sw/): ESP8266 Remote UART/Serial Terminal - Uses ttyd's web terminal and a compatible protocol
-- [ucli](https://github.com/tsadarsh/ucli): Command Line for everyone :family_man_woman_girl_boy: at [www.ucli.tech](https://www.ucli.tech).
+- [ucli](https://github.com/tsadarsh/ucli): Command Line for everyone :family_man_woman_girl_boy: at [www.ucli.tech](https://www.ucli.tech)
+- [vhs](https://github.com/charmbracelet/vhs): Your CLI home video recorder 📼
 
 ttyd is also packaged in various repositories:
 
