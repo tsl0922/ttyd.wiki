@@ -19,7 +19,14 @@ Then open <http://localhost:8080> with a browser, you will get a bash shell with
 - If you want to login with your system accounts on the web browser, run `ttyd login`.
 - You can even run a none shell command like vim, try: `ttyd vim`, the web browser will show you a vim editor.
 - Sharing single process with multiple clients: `ttyd tmux new -A -s ttyd vim`, run `tmux new -A -s ttyd` to connect to the tmux session from terminal.
-- Using [[client options|Client-Options]].
+
+# Client Options
+
+- enable [ZMODEM](https://en.wikipedia.org/wiki/ZMODEM) / [lrzsz](https://ohse.de/uwe/software/lrzsz.html) file transfer support: `ttyd -t enableZmodem=true bash`
+- enable [trzsz](https://trzsz.github.io/) file transfer support: `ttyd -t enableTrzsz=true bash`
+- enable [Sixel](https://en.wikipedia.org/wiki/Sixel) image output support ([img2sixel](https://saitoha.github.io/libsixel) / [lsix](https://github.com/hackerb9/lsix)): `ttyd -t enableSixel=true bash`
+
+[More](https://github.com/tsl0922/ttyd/wiki/Client-Options).
 
 # Docker image
 
