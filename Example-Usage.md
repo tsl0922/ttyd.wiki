@@ -1,10 +1,3 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
-- [Basic Usage](#basic-usage)
-- [Docker image](#docker-image)
-
-<!-- markdown-toc end -->
 # Basic Usage
 
 ttyd starts web server at port `7681` by default, you can use the `-p` option to change it, the `command` will be started with `arguments` as options. For example, run:
@@ -26,7 +19,7 @@ Then open <http://localhost:8080> with a browser, you will get a bash shell with
 - enable [trzsz](https://trzsz.github.io/) file transfer support: `ttyd -t enableTrzsz=true bash`
 - enable [Sixel](https://en.wikipedia.org/wiki/Sixel) image output support ([img2sixel](https://saitoha.github.io/libsixel) / [lsix](https://github.com/hackerb9/lsix)): `ttyd -t enableSixel=true bash`
 
-[More](https://github.com/tsl0922/ttyd/wiki/Client-Options).
+[More Options](https://github.com/tsl0922/ttyd/wiki/Client-Options).
 
 # Docker image
 
