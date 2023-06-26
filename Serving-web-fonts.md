@@ -31,4 +31,9 @@ It's possible to bundle web fonts to ttyd exetuable and use it, so that it won't
 
 #### Using the inlined font
 
-start ttyd with `-t "fontFamily=My Font"`, see also [Client Options](https://github.com/tsl0922/ttyd/wiki/Client-Options).
+start ttyd with `-t "fontFamily=My Font"`.
+
+#### See also
+
+- https://github.com/tsl0922/ttyd/pull/929
+- https://github.com/tsl0922/ttyd/wiki/Client-Options
