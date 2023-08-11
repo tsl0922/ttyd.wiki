@@ -61,7 +61,8 @@ You may also need to allow the web server's user to access ttyd's unix domain so
 sudo chown www-data:www-data /tmp/ttyd.sock
 ```
 
-** Proxying multiple ttyd sessions **
+**Proxying multiple ttyd sessions**
+
 It is possible to use Apache to host multiple ttyd instances with the following configuration.
 
 ```apache
@@ -91,7 +92,8 @@ It is possible to use Apache to host multiple ttyd instances with the following 
     </VirtualHost>
 ```
 
-** OIDC authenticating proxy **
+**OIDC authenticating proxy**
+
 The mod_auth_openidc can protect a running instance of ttyd with OpenID Connect. This will authenticate and authorize users before giving service. mod_auth_openidc can be set up to authenticate with Google or servers like Keycloak. The snippet below utilizes Keycloak; the preferred_username claim is used to restrict access of ttyd to a single user.
 
 ```apache
