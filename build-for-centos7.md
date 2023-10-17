@@ -82,4 +82,6 @@ j8
 
 ```
 use new lws :
-cc append `-D_NEW_LWS`
+cc append `-D_NEW_LWS` 
+
+[about old lws](https://github.com/tsl0922/ttyd/pull/1088#issuecomment-1766294409)
