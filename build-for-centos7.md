@@ -20,7 +20,7 @@ cc utils.c.o terminal.c.o protocol.c.o http.c.o server.c.o  -o ttyd  -lz  -luv -
 
 ## ttyd\>=1.7.0
 
-patch:
+loss patch:
 ```
 cat <<j8 |patch -p0
 +++ src/http.c
@@ -61,3 +61,25 @@ cat <<j8 |patch -p0
 
 j8
 ```
+
+## lossless patch
+```
+cat <<j8 |patch -p0
++++ src/http.c
+@@ -28,0 +29 @@
++#ifdef _NEW_LWS
+@@ -32,0 +34 @@
++#endif
++++ src/protocol.c
+@@ -183,0 +184 @@
++#ifdef _NEW_LWS
+@@ -186,0 +188 @@
++#endif
++++ src/server.c
+@@ -325,0 +326 @@
++  if(info.max_http_header_data < 0) info.max_http_header_data = 32767;
+j8
+
+```
+use new lws :
+cc append `-D_NEW_LWS`
