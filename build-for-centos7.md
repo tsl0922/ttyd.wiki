@@ -4,7 +4,7 @@ yum install -y epel-release
 yum install -y zlib-devel libuv-devel glibc-devel json-c-devel libwebsockets-devel
 yum install -y gcc patch
 ```
-> <=1.6.3
+## ttyd<=1.6.3
 ```
 mkdir b
 cd b
@@ -18,7 +18,7 @@ cc utils.c.o terminal.c.o protocol.c.o http.c.o server.c.o  -o ttyd  -lz  -luv -
 \cp ttyd /bin
 ```
 
->\>=1.7.0
+## ttyd\>=1.7.0
 
 patch:
 ```
@@ -49,7 +49,7 @@ cc utils.c.o pty.c.o protocol.c.o http.c.o server.c.o  -o ttyd  -lz  -luv -lutil
 \cp ttyd /bin
 ```
 
->patch >=1.7.4
+## patch >=1.7.4
 
 ```
 cat <<j8 |patch -p0
