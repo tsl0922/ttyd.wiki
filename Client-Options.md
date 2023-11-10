@@ -29,3 +29,7 @@ to try the example options above, run:
 ```bash
 ttyd -t cursorStyle=bar -t lineHeight=1.5 -t 'theme={"background": "green"}' bash
 ```
+
+### [trzsz](https://trzsz.github.io/) advanced usage
+
+- `-t trzszDragInitTimeout=3000`: set the timeout in milliseconds for initializing drag and drop files to upload. default is `3000` milliseconds. ([#1238](https://github.com/tsl0922/ttyd/pull/1238))
