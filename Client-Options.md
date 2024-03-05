@@ -15,6 +15,7 @@ ttyd has a mechanism to pass server side command-line arguments to the browser p
 - `-t enableSixel=true`: enable [Sixel](https://en.wikipedia.org/wiki/Sixel) image output support ([img2sixel](https://saitoha.github.io/libsixel) / [lsix](https://github.com/hackerb9/lsix))
 - `-t titleFixed=hello`: set a fixed title for the browser window ([#133](https://github.com/tsl0922/ttyd/issues/133))
 - `-t fontSize=20`: change the font size of the terminal
+- `-t unicodeVersion=11`: set xterm unicode support level (default: `11`, use `6` to disable unicode addon)
 
 ## Advanced usage
 
