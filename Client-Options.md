@@ -4,6 +4,14 @@ ttyd has a mechanism to pass server side command-line arguments to the browser p
 -t, --client-option     Send option to client (format: key=value), repeat to add more options
 ```
 
+You can also do the same thing with URL query parameters, for example:
+
+```
+http://localhost:7681/?fontSize=24&disableLeaveAlert=true&theme={%22background%22:%20%22green%22}
+```
+> [!Note]
+> URL query parameters has a higher priority than server side command-line arguments.
+
 ## Basic usage
 
 - `-t rendererType=canvas`: use the `canvas` renderer for xterm.js (default: `webgl`)
@@ -16,6 +24,7 @@ ttyd has a mechanism to pass server side command-line arguments to the browser p
 - `-t titleFixed=hello`: set a fixed title for the browser window ([#133](https://github.com/tsl0922/ttyd/issues/133))
 - `-t fontSize=20`: change the font size of the terminal
 - `-t unicodeVersion=11`: set xterm unicode support level (default: `11`, use `6` to disable unicode addon)
+- `-t trzszDragInitTimeout=3000`: set the timeout in milliseconds for initializing drag and drop files to upload. default is `3000` milliseconds. ([#1238](https://github.com/tsl0922/ttyd/pull/1238))
 
 ## Advanced usage
 
@@ -30,7 +39,3 @@ to try the example options above, run:
 ```bash
 ttyd -t cursorStyle=bar -t lineHeight=1.5 -t 'theme={"background": "green"}' bash
 ```
-
-### [trzsz](https://trzsz.github.io/) advanced usage
-
-- `-t trzszDragInitTimeout=3000`: set the timeout in milliseconds for initializing drag and drop files to upload. default is `3000` milliseconds. ([#1238](https://github.com/tsl0922/ttyd/pull/1238))
