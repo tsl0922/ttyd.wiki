@@ -24,7 +24,7 @@ http://localhost:7681/?fontSize=24&disableLeaveAlert=true&theme={%22background%2
 - `-t titleFixed=hello`: set a fixed title for the browser window ([#133](https://github.com/tsl0922/ttyd/issues/133))
 - `-t fontSize=20`: change the font size of the terminal
 - `-t unicodeVersion=11`: set xterm unicode support level (default: `11`, use `6` to disable unicode addon)
-- `-t trzszDragInitTimeout=3000`: set the timeout in milliseconds for initializing drag and drop files to upload. default is `3000` milliseconds. ([#1238](https://github.com/tsl0922/ttyd/pull/1238))
+- `-t trzszDragInitTimeout=3000`: set the timeout in milliseconds for initializing drag and drop files to upload. (default: `3000`) ([#1238](https://github.com/tsl0922/ttyd/pull/1238))
 
 ## Advanced usage
 
