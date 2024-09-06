@@ -12,6 +12,7 @@
 - [Wi-Se](https://github.com/Depau/wi-se-sw/): ESP8266 Remote UART/Serial Terminal - Uses ttyd's web terminal and a compatible protocol
 - [ucli](https://github.com/tsadarsh/ucli): Command Line for everyone :family_man_woman_girl_boy: at [www.ucli.tech](https://www.ucli.tech)
 - [vhs](https://github.com/charmbracelet/vhs): Your CLI home video recorder 📼
+- [OpenPanel](https://openpanel.com/?utm=ttyd_github): a modular web hosting control panel.
 
 ttyd is also packaged in various repositories:
 
