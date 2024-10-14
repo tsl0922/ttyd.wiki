@@ -24,7 +24,7 @@ ttyd --ssl --ssl-cert server.crt --ssl-key server.key --ssl-ca ca.crt bash
 You may want to test the client certificate verification with `curl`:
 
 ```bash
-curl --insecure --cert client.p12[:password] -v https://localhost:7681
+curl --insecure --cert-type P12 --cert client.p12[:password] -v https://localhost:7681
 ```
 
 If you don't want to enable client certificate verification, remove the `--ssl-ca` option.
