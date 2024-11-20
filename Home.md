@@ -13,6 +13,7 @@
 - [ucli](https://github.com/tsadarsh/ucli): Command Line for everyone :family_man_woman_girl_boy: at [www.ucli.tech](https://www.ucli.tech)
 - [vhs](https://github.com/charmbracelet/vhs): Your CLI home video recorder 📼
 - [OpenPanel](https://openpanel.com/?utm=ttyd_github): uses ttyd as its web terminal
+- [ttyd-go](https://github.com/WeidiDeng/ttyd-go): is a library to embed ttyd in your golang projects
 
 ttyd is also packaged in various repositories:
 
