@@ -21,6 +21,7 @@ http://localhost:7681/?fontSize=24&disableLeaveAlert=true&theme={%22background%2
 - `-t enableZmodem=true`: enable [ZMODEM](https://en.wikipedia.org/wiki/ZMODEM) / [lrzsz](https://ohse.de/uwe/software/lrzsz.html) file transfer support
 - `-t enableTrzsz=true`: enable [trzsz](https://trzsz.github.io) file transfer support ([#905](https://github.com/tsl0922/ttyd/issues/905))
 - `-t enableSixel=true`: enable [Sixel](https://en.wikipedia.org/wiki/Sixel) image output support ([img2sixel](https://saitoha.github.io/libsixel) / [lsix](https://github.com/hackerb9/lsix))
+- `-t closeOnDisconnect=true`: close the terminal on disconnection, this will disable reconnect
 - `-t titleFixed=hello`: set a fixed title for the browser window ([#133](https://github.com/tsl0922/ttyd/issues/133))
 - `-t fontSize=20`: change the font size of the terminal
 - `-t unicodeVersion=11`: set xterm unicode support level (default: `11`, use `6` to disable unicode addon)
