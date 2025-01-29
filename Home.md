@@ -2,6 +2,7 @@
 
 > Feel free to edit this page to add your own projects 😊
 - [Archboot](https://archboot.com): Additional Arch Linux ISOs and UKIs
+- [cloudtty](https://github.com/cloudtty/cloudtty): A Kubernetes Cloud Shell (Web Terminal) Operator
 - [DomTerm](https://domterm.org): uses a fork of ttyd ([#35](https://github.com/tsl0922/ttyd/issues/35))
 - [Home Assistant Community Add-on: SSH & Web Terminal](https://github.com/hassio-addons/addon-ssh)
 - [httpsh](https://github.com/leshniak/httpsh) 🔒🐚 – secure shell in your browser
