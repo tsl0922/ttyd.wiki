@@ -15,7 +15,7 @@
 - [vhs](https://github.com/charmbracelet/vhs): Your CLI home video recorder 📼
 - [OpenPanel](https://openpanel.com/?utm=ttyd_github): uses ttyd as its web terminal
 - [ttyd-go](https://github.com/WeidiDeng/ttyd-go): is a library to embed ttyd in your golang projects
-- [Femtofox](https://www.femtofox.com): An ultra-low-power Linux-based Meshtastic development platform
+- [Femtofox](https://www.femtofox.com): 🦊 An ultra-low-power Linux-based Meshtastic development platform
 
 ttyd is also packaged in various repositories:
 
