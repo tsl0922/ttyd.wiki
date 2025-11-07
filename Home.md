@@ -16,6 +16,8 @@
 - [OpenPanel](https://openpanel.com/?utm=ttyd_github): uses ttyd as its web terminal
 - [ttyd-go](https://github.com/WeidiDeng/ttyd-go): is a library to embed ttyd in your golang projects
 - [Femtofox](https://www.femtofox.com): 🦊 An ultra-low-power Linux-based Meshtastic development platform
+- [ttyd-client](https://github.com/krypton-byte/ttyd-client): A cross-platform Python client for connecting to ttyd servers via command line
+
 
 ttyd is also packaged in various repositories:
 
