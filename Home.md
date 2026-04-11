@@ -17,7 +17,7 @@
 - [ttyd-go](https://github.com/WeidiDeng/ttyd-go): is a library to embed ttyd in your golang projects
 - [Femtofox](https://www.femtofox.com): 🦊 An ultra-low-power Linux-based Meshtastic development platform
 - [ttyd-client](https://github.com/krypton-byte/ttyd-client): A cross-platform Python client for connecting to ttyd servers via command line
-
+- [Termote](https://github.com/lamngockhuong/termote): PWA for remotely controlling CLI tools (Claude Code, GitHub Copilot, any terminal) from mobile/desktop, with tmux session management, gesture controls, and virtual keyboard.
 
 ttyd is also packaged in various repositories:
 
